@@ -1,5 +1,4646 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 19,
+      "end_time": 20,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Music playing"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "60b66a94-f802-4487-8817-71a417276407"
+    },
+    {
+      "start_time": 100,
+      "end_time": 100,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "d486a30f-22fc-4ec2-812b-cd5d1f8ad40e"
+    },
+    {
+      "start_time": 227,
+      "end_time": 229,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Music playing"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "cdf95570-f500-4a97-a6c7-eab389ba96d1"
+    },
+    {
+      "start_time": 258,
+      "end_time": 259,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Your name, please."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "404e40ea-66e3-4d78-b648-439dc09a43e4"
+    },
+    {
+      "start_time": 300,
+      "end_time": 303,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Alcira Lope de Lope."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "590c070e-4a3f-4465-9211-d3355c6bdbf0"
+    },
+    {
+      "start_time": 329,
+      "end_time": 336,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Alcira López de López belongs to a community of alfareros that, in the surroundings of Minaclavero, maintains the alfarera tradition in Cordón."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "817d9113-3a79-491a-8ea4-1030dcf18888"
+    },
+    {
+      "start_time": 338,
+      "end_time": 348,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The origins of this artisanía that has been transmitted from generation to generation, come back to our indigenous past, although it has suffered the impact of the Spanish conquest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "c0f3361d-ff41-4f6a-830f-57096d3e918d"
+    },
+    {
+      "start_time": 354,
+      "end_time": 402,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The indigenous characters remained well-marked in the manufacturing technique employed by the old partners, who learned and gave them the job."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "18f50290-6771-4665-9152-e523be21aaf4"
+    },
+    {
+      "start_time": 402,
+      "end_time": 403,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Where did Alcira learn the job?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "545364f7-548a-4dec-bda8-c7a555fbebce"
+    },
+    {
+      "start_time": 406,
+      "end_time": 407,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Here with my mother."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "848499c8-3442-4a0e-bee1-7069f059e205"
+    },
+    {
+      "start_time": 407,
+      "end_time": 407,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How did she do it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "7161c6c6-e60f-48a5-bc94-4e634033f79f"
+    },
+    {
+      "start_time": 407,
+      "end_time": 411,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Look, I missed so many things that I started by doing them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "ccb2c9cc-9135-4b8d-86c5-1523c7e656b9"
+    },
+    {
+      "start_time": 411,
+      "end_time": 414,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "First the sounds of Masamorros, then the singers and the brazeros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "111a78f1-8a5a-45a9-9314-80af88d82a6c"
+    },
+    {
+      "start_time": 414,
+      "end_time": 418,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I didn't have anywhere to put it and I started doing it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "9fd76051-c9d6-4f0a-bb1a-2869c836e0a7"
+    },
+    {
+      "start_time": 424,
+      "end_time": 426,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I came out high like a bell."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "a4380e87-0d63-42fd-9eef-d7dbbfad5e30"
+    },
+    {
+      "start_time": 427,
+      "end_time": 427,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Then I improved it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "7d813a74-2311-416d-806d-e3c76049b081"
+    },
+    {
+      "start_time": 428,
+      "end_time": 429,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One of them realizes how it can be."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "667441e3-2b9a-43af-b811-181b997561aa"
+    },
+    {
+      "start_time": 429,
+      "end_time": 433,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The goats and the tortugas copy them somewhere?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "672ca303-ae38-43cf-a68e-acf093b2541c"
+    },
+    {
+      "start_time": 433,
+      "end_time": 436,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No, no, I lived in my home."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "839f4f37-77da-4837-9cef-c62a951ff567"
+    },
+    {
+      "start_time": 436,
+      "end_time": 437,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But here there are tortugas?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "eea9dd59-4311-4dff-b3c6-d8c227a172bb"
+    },
+    {
+      "start_time": 437,
+      "end_time": 440,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No, I never saw them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "3d9de095-dd9c-4267-839d-5cab7cd15ee3"
+    },
+    {
+      "start_time": 440,
+      "end_time": 441,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "From my head, mom."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "a173c366-d65b-48da-a1c5-805503a68ece"
+    },
+    {
+      "start_time": 441,
+      "end_time": 442,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I realized how tortugas are."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "07f57750-490b-4791-beb0-111769986ef1"
+    },
+    {
+      "start_time": 442,
+      "end_time": 451,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Who helps you in the house with the ceramics?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "3ce39f2c-abc7-4a9c-bf9d-167e5a9ab45f"
+    },
+    {
+      "start_time": 453,
+      "end_time": 455,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me ayuda mi marido y son cinco chicos que hay ahora."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "d7fa8efa-263e-44f9-bf26-0f9423a04fbe"
+    },
+    {
+      "start_time": 456,
+      "end_time": 457,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Todos tienen que ayudar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "0dddb729-1243-4dd2-98da-accba611a684"
+    },
+    {
+      "start_time": 457,
+      "end_time": 500,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Les alcanza para vivir, Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "617ff77a-5d60-4269-8e2f-593f895a7aed"
+    },
+    {
+      "start_time": 501,
+      "end_time": 502,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y más o menos, señora."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "aa0f2229-893f-48b6-8cac-1d648017005f"
+    },
+    {
+      "start_time": 503,
+      "end_time": 506,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ahora con la vida tan cara, usted sabe que amo a Inoma."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfarería artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "raíces indígenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmisión intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira López de López"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conquista española"
+        }
+      ],
+      "uuid": "903034e5-7ab3-4258-9aab-c068df2b837f"
+    },
+    {
+      "start_time": 507,
+      "end_time": 508,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Por la razón de la carura, ¿vio?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "029e6210-7bdd-4ae3-8203-a51835417065"
+    },
+    {
+      "start_time": 509,
+      "end_time": 517,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Todos tan caros y la cerámica se puede decir es poco lo que adelanta."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "97d6bd25-4ce1-4f05-a821-50280af0af47"
+    },
+    {
+      "start_time": 519,
+      "end_time": 521,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿De dónde sacan las sillas?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "0a9d776a-26b7-43b8-873a-112c1cc07e63"
+    },
+    {
+      "start_time": 522,
+      "end_time": 525,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I brought my husband to Caballo, from a bar in two kilometers below."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "11137d33-19c6-46e0-86b5-c3845b907680"
+    },
+    {
+      "start_time": 528,
+      "end_time": 535,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'll take you to the boy on the way."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "766afccf-4e73-43a3-b584-6d0cc8b23a74"
+    },
+    {
+      "start_time": 535,
+      "end_time": 540,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There's a table to sell to the tourists who pass by."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "67f17ae9-d88b-4aa7-9144-e584e575ac37"
+    },
+    {
+      "start_time": 540,
+      "end_time": 541,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then they pass by."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "b67dd1bd-3d63-4b00-91f8-591a24bebce6"
+    },
+    {
+      "start_time": 541,
+      "end_time": 543,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And more or less, ma'am, in summer, more than in winter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "2d4dec7b-919b-486f-aa76-a817a3e64028"
+    },
+    {
+      "start_time": 556,
+      "end_time": 558,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tell me, Alcira, how do you choose the agreda?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "48f0479d-0121-4b00-a021-b65d6d47e588"
+    },
+    {
+      "start_time": 559,
+      "end_time": 600,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And my husband knows."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "45ae54dc-2012-489a-bc26-3a721a88e1ea"
+    },
+    {
+      "start_time": 601,
+      "end_time": 606,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It has to be black and smooth, the strongest and the one that breaks."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "90830510-b94e-43e2-b1ad-6b8d94deb318"
+    },
+    {
+      "start_time": 607,
+      "end_time": 610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You have to burn it, it explodes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "f9192443-f7a8-4799-b5c5-f479ec12f9ad"
+    },
+    {
+      "start_time": 610,
+      "end_time": 610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "334d51ef-06fc-4a72-b3f6-79f5e44da9fc"
+    },
+    {
+      "start_time": 610,
+      "end_time": 615,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then you have to bring it to the houses and grind it to make the big taverns."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "6a2bfd11-bf6d-4fa2-8e4e-2fcc875c4675"
+    },
+    {
+      "start_time": 615,
+      "end_time": 618,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For Ráspera's aunt, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "9de5cc1c-3dcd-43cf-a265-70026b95bf44"
+    },
+    {
+      "start_time": 618,
+      "end_time": 622,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "From there you can soak in cantero, in brothel, with water, or in a pot."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "04259327-8ac1-4f3a-b3da-e1238f654fdb"
+    },
+    {
+      "start_time": 626,
+      "end_time": 627,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It dissolves only or it helps with the hand."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "243e2cfd-648a-4752-bb77-05858c508a95"
+    },
+    {
+      "start_time": 627,
+      "end_time": 631,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Then you have to strain it to remove the sand in the little stones."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "b0935702-af1c-41bd-96f8-6295bd0c0dda"
+    },
+    {
+      "start_time": 631,
+      "end_time": 637,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Where do I keep it after it has been strained?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ac903fa6-b4e7-4536-91b9-6aeb183d2476"
+    },
+    {
+      "start_time": 637,
+      "end_time": 641,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I have to keep it in containers and cover it well kneaded."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ac279035-6b28-4c50-b9b7-9e24ec446a9c"
+    },
+    {
+      "start_time": 641,
+      "end_time": 644,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I keep it kneaded as kneaded to make the bread."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "1432183b-ecb0-4e6e-b601-e2b83aaa206f"
+    },
+    {
+      "start_time": 655,
+      "end_time": 656,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The End"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "dc9ebcb5-d55b-4683-9f0b-7513c2b87fef"
+    },
+    {
+      "start_time": 735,
+      "end_time": 736,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How long does it take to form a cabrita?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "3c21f980-9ef2-472d-9b7b-f2d6d0e4e3eb"
+    },
+    {
+      "start_time": 736,
+      "end_time": 740,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How long does it take to form a cabrita?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "2ef8f091-9baf-4ba4-aa1e-529401da6543"
+    },
+    {
+      "start_time": 740,
+      "end_time": 742,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Before half an hour, it takes a long time to form a cabrita."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "cd51a231-c4d1-4ae1-b22f-818ad3cca2cd"
+    },
+    {
+      "start_time": 743,
+      "end_time": 746,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Instead, the Jullijarras take longer."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "e10e5dde-d22d-4d9c-b31c-8e5221594956"
+    },
+    {
+      "start_time": 746,
+      "end_time": 749,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You have to add them without using the birch."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "0fc547f9-7df7-4d22-901c-245c6d7411c8"
+    },
+    {
+      "start_time": 749,
+      "end_time": 758,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That takes time."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "891b2fcc-be90-457d-9425-4283d88d1443"
+    },
+    {
+      "start_time": 758,
+      "end_time": 759,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you like that others learn their work?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "7b4ca607-f2d2-4258-821f-f1db7c05b4d4"
+    },
+    {
+      "start_time": 759,
+      "end_time": 802,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I like that they learn just like I do."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "d452eb8d-6ba9-41e9-8671-0c37e4b490a0"
+    },
+    {
+      "start_time": 803,
+      "end_time": 805,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That they learn to earn bread."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "d457f4ec-bc7a-4172-b129-8a7e091254d7"
+    },
+    {
+      "start_time": 806,
+      "end_time": 809,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "If they ask me how I do it, I tell them how I do it and everything."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "7d0c690b-4d58-467d-912f-02caae2c0844"
+    },
+    {
+      "start_time": 809,
+      "end_time": 812,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do they copy each other?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "9170cb9a-e30e-4974-85e0-650ff9a64440"
+    },
+    {
+      "start_time": 813,
+      "end_time": 814,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "40f99779-2118-47ac-a747-885ad5a0e3a9"
+    },
+    {
+      "start_time": 814,
+      "end_time": 815,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The things that my sister did, I never did."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "bfbba4d4-37e9-493a-a5f6-6c8b3813d9fa"
+    },
+    {
+      "start_time": 815,
+      "end_time": 817,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because I didn't look good."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "eeaca223-eb79-4e1d-b28d-2aedbbf71406"
+    },
+    {
+      "start_time": 817,
+      "end_time": 819,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "If I look good, I have memories and I do them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "0f86081e-eb71-49d6-a00a-0ba7b8eb7c9a"
+    },
+    {
+      "start_time": 819,
+      "end_time": 827,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then, deformed, you have to put them to sleep."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "22fde3eb-406e-4bf1-a52e-b7e5d93cd508"
+    },
+    {
+      "start_time": 831,
+      "end_time": 835,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They are left one day for the other so that they are in the condition of being arranged."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "a474aeec-8ef4-442f-b60b-11174c11e961"
+    },
+    {
+      "start_time": 835,
+      "end_time": 837,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "With whom do you arrange them, Cira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "7e0cfe0c-3dfd-41e2-88da-f1580ee7122f"
+    },
+    {
+      "start_time": 837,
+      "end_time": 838,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "With the tools."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "13cfb4be-ee7d-4c38-921b-b4b473b74032"
+    },
+    {
+      "start_time": 838,
+      "end_time": 840,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I have a knife and a spoon, a iron to remove the mud and a bone."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "2f7e2446-b087-41c6-97a6-35083ff9aa83"
+    },
+    {
+      "start_time": 906,
+      "end_time": 906,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ef5cf9c4-9070-4af8-b28b-42d7930aa47f"
+    },
+    {
+      "start_time": 941,
+      "end_time": 1004,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How do you usually call them?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "fb42975f-371b-4ea5-8a04-1eba0adaf4b2"
+    },
+    {
+      "start_time": 1004,
+      "end_time": 1005,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Seramiqueros, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "f385a2ce-2e3c-4a0a-9a39-2ef7963ed66c"
+    },
+    {
+      "start_time": 1005,
+      "end_time": 1007,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes, Seramiqueros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "dc5f3ef3-baa5-493e-b828-b28d52a7d00b"
+    },
+    {
+      "start_time": 1011,
+      "end_time": 1013,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Quiénes son los heramiqueros más antiguos?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "8ebe0869-711e-4323-b01d-e4a57eb2768d"
+    },
+    {
+      "start_time": 1014,
+      "end_time": 1018,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "De los más viejos quedó doña Manuela Ortega, que vive para allá arriba."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "39f1db40-e356-49ce-928c-820b1d78d7a3"
+    },
+    {
+      "start_time": 1018,
+      "end_time": 1021,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero vaya a saber, dice que esto viene en los indios."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "abb6e8e1-5727-4d74-9cfd-aa3f9f2142ec"
+    },
+    {
+      "start_time": 1059,
+      "end_time": 1108,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And these rock stones are the ones we use to polish them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "c3cc8dd4-a2fe-46c2-aa83-01d168b4dc77"
+    },
+    {
+      "start_time": 1108,
+      "end_time": 1110,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Where do they come from?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "11ef6d86-4e63-47e5-8ffb-83cee5f9c12c"
+    },
+    {
+      "start_time": 1110,
+      "end_time": 1114,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "From the deep river, the one that keeps going down the coast, you see?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "72cc249c-a0fc-47d8-9302-81007704359a"
+    },
+    {
+      "start_time": 1114,
+      "end_time": 1116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And how do they call them?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "b509c7e4-8411-4929-a134-cc685134bcbd"
+    },
+    {
+      "start_time": 1116,
+      "end_time": 1120,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the austral rock, we call it, are white and thin in different ways."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "966555f6-26e6-42b7-bacc-875be9ab033d"
+    },
+    {
+      "start_time": 1120,
+      "end_time": 1124,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One thin for the origin, the other wide for the source, and so on."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ffdda3c5-70dd-4b7d-8f94-d89200c463b6"
+    },
+    {
+      "start_time": 1128,
+      "end_time": 1129,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How long do these stones last?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "88842be3-f2eb-4e24-b148-c46dd1ca06b3"
+    },
+    {
+      "start_time": 1130,
+      "end_time": 1134,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh, years ago, I started making ceramics that I have, so that I don't lose them, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "43c7bd72-318d-41c0-9650-86a14b06b5be"
+    },
+    {
+      "start_time": 1134,
+      "end_time": 1138,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So that I don't lose them and take care of them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "68894b3e-bb8a-4766-91f3-a420d717feaf"
+    },
+    {
+      "start_time": 1144,
+      "end_time": 1145,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What do you like to do the most, Sira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "7be6e417-e05e-4bf0-a804-5995f504430a"
+    },
+    {
+      "start_time": 1146,
+      "end_time": 1148,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The fountain."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "51419101-1be5-401a-b60d-d9bb8319ab53"
+    },
+    {
+      "start_time": 1148,
+      "end_time": 1149,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It costs me animals."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "f0fabf24-e22d-4069-8e77-1a41cc3fa4d5"
+    },
+    {
+      "start_time": 1149,
+      "end_time": 1150,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The boys do it better."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "591f5d15-6731-45c6-96b8-c9ee8e84022c"
+    },
+    {
+      "start_time": 1150,
+      "end_time": 1153,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Why do you like it more?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "85b6d9de-e42c-4a62-aebc-f6f10c318d6b"
+    },
+    {
+      "start_time": 1154,
+      "end_time": 1155,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because it's easier."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "b80bf3f1-71f9-4666-809d-f9f58c1ae6bb"
+    },
+    {
+      "start_time": 1158,
+      "end_time": 1159,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Music playing"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "2999aa02-fe14-40e5-b682-af17deb0899a"
+    },
+    {
+      "start_time": 1238,
+      "end_time": 1238,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Music playing"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "634b6edc-e657-4265-b1fc-5b6461c534cc"
+    },
+    {
+      "start_time": 1308,
+      "end_time": 1312,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you like to vary the style of the motifs?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "57036c63-3475-434f-b32c-b75386bc46ab"
+    },
+    {
+      "start_time": 1313,
+      "end_time": 1314,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I like to change."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "638036bf-7461-48b2-a8c8-86d7ee4cc0c2"
+    },
+    {
+      "start_time": 1314,
+      "end_time": 1316,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Many things are the same and you can believe that it is mold."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "946ea899-2ace-48d3-8ed3-fdc17891368e"
+    },
+    {
+      "start_time": 1319,
+      "end_time": 1325,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In exchange for obiedo, the use of this old mold is a help to accelerate the task."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "61f16c70-a77f-4712-93ed-69057b415095"
+    },
+    {
+      "start_time": 1332,
+      "end_time": 1337,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "However, the use of mold presupposes a new stage, the one of the industry."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "6d7b0f42-9a69-4cd5-b28b-3e1b65410a87"
+    },
+    {
+      "start_time": 1338,
+      "end_time": 1344,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Rafael Pino, old Alfarero of the area, has taken his craft to a serious production stage."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "7552150d-f76f-46da-8384-045faca0efe3"
+    },
+    {
+      "start_time": 1409,
+      "end_time": 1416,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What time do you work in the ceramics, Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "90f90ca8-b576-4c2a-b265-2ca69563c8b8"
+    },
+    {
+      "start_time": 1416,
+      "end_time": 1418,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In winter, more than in summer."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "db03c7c5-913f-4b31-9e96-4663ff12d07b"
+    },
+    {
+      "start_time": 1439,
+      "end_time": 1442,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because in summer, many go to work in the hotels."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "3e013525-f31b-4e08-920b-9b5591ccaf33"
+    },
+    {
+      "start_time": 1443,
+      "end_time": 1445,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In the washroom, in the kitchen and in other things."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "827e3be9-b4d9-4a8b-984e-083fc228ec5f"
+    },
+    {
+      "start_time": 1445,
+      "end_time": 1448,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You have to take advantage when you go to work."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "77b43221-b372-4d93-ade2-666ea5181f3a"
+    },
+    {
+      "start_time": 1450,
+      "end_time": 1455,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But you know, in this of the ceramics I win, but to do a job that suffers."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "9887cc51-c764-4d2b-a5b7-8a6edcf75ec8"
+    },
+    {
+      "start_time": 1457,
+      "end_time": 1500,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In winter we don't have time, but the earth is scattered."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "b495f960-d99f-4df3-a4a3-567c8ee3d836"
+    },
+    {
+      "start_time": 1500,
+      "end_time": 1503,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I have it saved, but it is scattered the same."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ea5ba463-b7e9-41f6-b4ce-5752aba31097"
+    },
+    {
+      "start_time": 1508,
+      "end_time": 1508,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "d6e820fb-3253-4643-8e2e-ee7c0029a87d"
+    },
+    {
+      "start_time": 1542,
+      "end_time": 1543,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿En qué lugar prefere quemar al cirás?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "8bc7b8d4-f148-4ab7-909a-d058253cccfd"
+    },
+    {
+      "start_time": 1543,
+      "end_time": 1546,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cómo hace usted para elegir el sitio de la quema?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "1828db8e-3bcb-4835-b882-4d1e4fe4091c"
+    },
+    {
+      "start_time": 1547,
+      "end_time": 1550,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y es como hacer quema en un réparo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "a591ae01-c700-4434-a027-91fcb49bf8dd"
+    },
+    {
+      "start_time": 1551,
+      "end_time": 1556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A veces es quemar en la cocina, o eses por ahí, en un repari, o lejos del viento."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "86a7278a-dfb8-4f3b-9c0f-355f0b73f264"
+    },
+    {
+      "start_time": 1557,
+      "end_time": 1559,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque si hace viento, se revientan todas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "1187cc9c-7868-4117-8f68-9cb69ed26012"
+    },
+    {
+      "start_time": 1559,
+      "end_time": 1606,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cómo prepara la quemada al cirás?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "fcff16ab-f38e-4685-91ec-faf7dc8e2f51"
+    },
+    {
+      "start_time": 1607,
+      "end_time": 1608,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Primero no el fogón."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "2c23410a-25ad-445b-8973-bf75cdd55c24"
+    },
+    {
+      "start_time": 1610,
+      "end_time": 1614,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Después tengo que poner abajo la camada de guano vaca, una camada bien grande."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "9abb9dfd-8b92-4aba-9626-f4d6f29f48c8"
+    },
+    {
+      "start_time": 1617,
+      "end_time": 1618,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Poné la cerámica ahí."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "6db0f1b0-fa9c-4f8d-a090-78b81de82f14"
+    },
+    {
+      "start_time": 1619,
+      "end_time": 1622,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Taparla con otra cama de guano vaca, bien seco."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "5d5ff8bb-7266-4e25-9563-ef5fcae03919"
+    },
+    {
+      "start_time": 1624,
+      "end_time": 1629,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y ahí sí, entonces que están tapadas les arrimo unas brasas para ponerle fuego."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "1610154d-4a3b-4564-b65a-5a307a0b4fee"
+    },
+    {
+      "start_time": 1645,
+      "end_time": 1647,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sometimes they break, sometimes they break."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "0c3acc44-f87f-4685-b9a2-d2457e927d1d"
+    },
+    {
+      "start_time": 1648,
+      "end_time": 1649,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Why do you think that's happening?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "4fcb5e23-b149-49fe-aaa1-f4b724e38a66"
+    },
+    {
+      "start_time": 1649,
+      "end_time": 1651,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And sometimes the earth is very strong."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "f707ad68-f652-47e7-ad70-9018e86f80a9"
+    },
+    {
+      "start_time": 1651,
+      "end_time": 1654,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A little because they come with vets and they explode."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "c7956ac3-7cdf-41e7-bfd2-c2fc75a28971"
+    },
+    {
+      "start_time": 1654,
+      "end_time": 1657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And also because we can't burn them to sell them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "f66e63c7-b62e-498e-a7b6-27080e2dc1a8"
+    },
+    {
+      "start_time": 1657,
+      "end_time": 1659,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Once they are ready, they are colored."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "5469454c-1896-4c74-b9ee-7669285cdc90"
+    },
+    {
+      "start_time": 1659,
+      "end_time": 1701,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What do they do to make them look like this?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "7def37a5-126a-4351-b84b-70a947f3deba"
+    },
+    {
+      "start_time": 1702,
+      "end_time": 1704,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We leave them until the fire is extinguished."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "07dedf70-e5ae-495f-ab14-93f721024cf1"
+    },
+    {
+      "start_time": 1704,
+      "end_time": 1706,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They cool down and they don't melt."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "e06bcb5e-25e0-46d7-94ec-cb87c55fc74f"
+    },
+    {
+      "start_time": 1706,
+      "end_time": 1707,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And to make them black,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "3e13d013-6ca1-47e2-963c-0010f8b9ed63"
+    },
+    {
+      "start_time": 1713,
+      "end_time": 1716,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A esa hay que amarlas utilizando guano caballo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "c1765ffc-bcc5-4fa1-b626-59bf3ae5d124"
+    },
+    {
+      "start_time": 1717,
+      "end_time": 1720,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Que usted lo muele y se hace como pulvo bien desecho."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ef74339d-b929-4ca2-9093-de3a5819bb8c"
+    },
+    {
+      "start_time": 1721,
+      "end_time": 1725,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Meternas ahí e irnos moviendo para que no se prende el guano caballo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ab8b1c61-c67e-4578-bb05-6817a463ca35"
+    },
+    {
+      "start_time": 1726,
+      "end_time": 1727,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque no tiene que se llama."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "5846fecb-a5ba-4d22-9863-0455d58fdcf2"
+    },
+    {
+      "start_time": 1747,
+      "end_time": 1748,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "70fbfe3d-9eb6-43a9-b83b-85044d3b8f36"
+    },
+    {
+      "start_time": 1820,
+      "end_time": 1823,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The king of his work, Alcira,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ee7e5c51-b557-404f-8037-a26fca42ac88"
+    },
+    {
+      "start_time": 1848,
+      "end_time": 1850,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I write eleven children with this job."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "885a5d23-9934-4915-a616-0c96e2ecd27c"
+    },
+    {
+      "start_time": 1850,
+      "end_time": 1854,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I was the bandit before, but I disobeyed the children."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "47d84ad4-6fcd-4d14-8e7e-5d6534ab305b"
+    },
+    {
+      "start_time": 1855,
+      "end_time": 1856,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you feel happy when you work?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "1c1c87aa-e30c-44af-87ea-78d7eedd892b"
+    },
+    {
+      "start_time": 1856,
+      "end_time": 1859,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What do I have to say now?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "816da110-4184-4843-be9a-270b39f9744d"
+    },
+    {
+      "start_time": 1859,
+      "end_time": 1901,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And tell me what you feel."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "ea39dbd8-8f19-4101-b406-6a0f89ebd583"
+    },
+    {
+      "start_time": 1901,
+      "end_time": 1904,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And yes, I never get tired."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "df33163e-6754-42bc-a025-e573a580f6c9"
+    },
+    {
+      "start_time": 1905,
+      "end_time": 1906,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Except when I'm sick."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "404fe20c-9b5e-4d35-bc7f-12b359ca27db"
+    },
+    {
+      "start_time": 1906,
+      "end_time": 1909,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I get affected by the wetness of the earth."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "64a34a67-ab1b-4dcd-b896-6ab6a878eb8a"
+    },
+    {
+      "start_time": 1909,
+      "end_time": 1912,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I've been forbidden, but there's nothing else to do."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "cd54d5ac-9404-48be-af77-61d947580c8c"
+    },
+    {
+      "start_time": 1918,
+      "end_time": 1921,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And tell me, Alcira, do you think we're going to help her with this movie?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "a418df20-7d46-45b6-b6b7-d6bbec5f8872"
+    },
+    {
+      "start_time": 1923,
+      "end_time": 1926,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And maybe they would help us, but until now nobody has helped us."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cine latinoamericano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Raymundo Gleyser"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajadores"
+        }
+      ],
+      "uuid": "286d6729-da47-4f16-849a-e9c9903903e1"
+    }
+  ],
   "set": "Default",
   "event_id": "b6d75e1d-e94c-435f-b705-33d022ae68a8",
   "source_id": "11919bae-1d8d-4391-9a52-155328107ea6"
